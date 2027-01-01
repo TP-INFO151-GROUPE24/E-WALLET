@@ -25,4 +25,11 @@ public class Users {
      private String numero;
 
      private String motDePasse;
+     public String getNom() {
+        return nom;
+     }
+
+     public void setNom( String nom) {
+        this.nom = nom;
+     }
 }
